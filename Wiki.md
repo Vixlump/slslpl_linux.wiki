@@ -15,6 +15,7 @@
 [Library's Library](https://github.com/Vixlump/slslpl_linux/wiki/Library's-Library)
 
 [Tap Library](https://github.com/Vixlump/slslpl_linux/wiki/Tap-Library)
+
 [Graphics Library](https://github.com/Vixlump/slslpl_linux/wiki/Graphics-Library)
 
 [Optimization Library](https://github.com/Vixlump/slslpl_linux/wiki/Optimization-Library)
